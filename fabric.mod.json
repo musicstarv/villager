@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "villagerbarter",
+  "version": "${version}",
+  "name": "Villager Barter",
+  "description": "Обмен с жителями: квесты по профессиям и награды за изумруды/квестовые предметы.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.villagerbarter.VillagerBarter"],
+    "client": ["com.example.villagerbarter.client.VillagerBarterClient"]
+  },
+  "mixins": ["villagerbarter.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
